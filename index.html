@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Havas jó reggelt</title>
+<meta name="claude:search" content="Havas ablak reggeli üzenetekkel: a látogató sorsjegyszerűen lekaparja a havas bevonatot, és alatta egy rövid, kedves üzenetet vagy idézetet talál. Új hó hullik, és jön a következő. A hóból kristályok potyognak, néha átrepül egy ufó. Hajnali téli táj faházzal és hóemberrel, ásványok és egy fehér kiskutya a párkányon. Játékos kaparós üdvözlőlap.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@600;800&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#2b1a24;color:#fff6e6;font:600 17px/1.5 Nunito,system-ui,sans-serif;overflow:hidden}
+main{height:100%;display:flex;flex-direction:column}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#pane{position:relative;flex:1;margin:14px 14px 0;border:12px solid #7a4a35;border-bottom:0;border-radius:18px 18px 0 0;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;box-shadow:inset 0 0 0 3px #4d2b22;background:#28345f}
+#pane>svg,#pane>canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#msg{pointer-events:none;position:absolute;inset:6% 7% 36%;margin:0;display:grid;justify-items:center;align-content:center;text-align:center;font:700 clamp(34px,8.5vmin,68px)/1.1 Caveat,cursive;text-wrap:balance;text-shadow:0 2px 10px #1c2348}
+#snow,#top,#fall{pointer-events:none}
+#pane>#ufo{inset:0 auto auto 0;width:clamp(84px,20vmin,130px);height:auto;visibility:hidden;cursor:pointer}
+.beam{opacity:0;transition:opacity .3s}.on .beam{opacity:.5}
+.sm circle{animation:sm 5s infinite linear}.sm circle:nth-child(2){animation-delay:-1.700s}.sm circle:nth-child(3){animation-delay:-3.400s}@keyframes sm{from{transform:none;opacity:.9}to{transform:translate(14px,-46px);opacity:0}}
+.bun{animation:bun 7s infinite}@keyframes bun{0%,60%,72%,84%,100%{transform:none}66%{transform:translateY(-12px)}78%{transform:translateY(-8px)}}
+#snow{transition:opacity .9s,transform .9s}
+#snow.melt{opacity:0;transform:translateY(12%)}
+#snow.off{transition:none;opacity:1;transform:translateY(-101%)}
+#msg small{font:600 clamp(16px,3.4vmin,21px)/1.3 Nunito,system-ui,sans-serif;margin-top:12px}
+#aur{opacity:0}
+</style></head><body><main>
+<div id="pane">
+<svg viewBox="0 0 400 700" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop class="k" offset="0" stop-color="#28345f"/><stop class="k" offset=".45" stop-color="#7a4f86"/><stop class="k" offset=".72" stop-color="#f2a07f"/></linearGradient>
+<linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1e4"/><stop offset="1" stop-color="#b9b6dd"/></linearGradient></defs>
+<path fill="url(#s)" d="M-600 0h1600v700H-600z"/>
+<g id="aur" fill="none" stroke-linecap="round"><path stroke="#6fe3b4" stroke-width="34" opacity=".22" d="M-600 160Q-300 40-60 130T300 90 640 130 1000 60"/><path stroke="#9ff5d2" stroke-width="12" opacity=".3" d="M-600 190Q-280 70-50 160T310 120 640 160 1000 90"/><path stroke="#b58df0" stroke-width="22" opacity=".2" d="M-600 110Q-300 0-60 85T300 45 640 85 1000 10"/></g>
+<circle cx="285" cy="505" r="70" fill="#ffd9a0" opacity=".35"/><circle cx="285" cy="505" r="40" fill="#ffe9bd"/>
+<path fill="#b98bb0" d="M-600 520Q-300 440-100 505T140 470 330 525 600 465 1000 520V700H-600z"/>
+<path fill="#dcbfd2" d="M-600 570Q-250 500 60 556T420 540 1000 570V700H-600z"/>
+<g fill="#4c4a78"><path d="M52 590l22-62 22 62zM58 562l16-52 16 52zM98 598l16-46 16 46zM102 576l12-40 12 40zM338 588l20-58 20 58zM343 562l15-48 15 48z"/></g>
+<g fill="#fff1e4"><path d="M65 539l9-29 9 29-9-6zM106 562l8-26 8 26-8-5zM349 541l9-27 9 27-9-6z"/></g>
+<g class="sm" fill="#fff" opacity=".7"><circle cx="227" cy="536" r="5"/><circle cx="227" cy="536" r="6"/><circle cx="227" cy="536" r="7"/></g>
+<path fill="#5a3546" d="M221 540h11v22h-11z"/><path fill="#8a5040" d="M168 572h72v36h-72z"/><path fill="#6b3b3a" d="M216 572h24v36h-24z"/>
+<path fill="#fff6ee" d="M158 576l22-29h50l20 29z"/><path fill="#cfc6e6" d="M230 547l20 29h-34z"/>
+<path fill="#ffd77f" d="M176 582h13v13h-13zM222 582h11v13h-11z"/><path fill="none" stroke="#5a3546" stroke-width="1.500" d="M182.500 582v13M176 588.500h13M227.500 582v13"/><path fill="#4d2b32" d="M197 582h13v26h-13z"/>
+<path fill="url(#h)" d="M-600 620Q-200 560 120 600T500 590 1000 620V700H-600z"/>
+<path d="M203 612q8 22-14 40t-18 48" fill="none" stroke="#d3cbe6" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 12"/>
+<g transform="translate(306 640)"><ellipse cy="3" rx="26" ry="5" fill="#bdb6da"/><circle cy="-13" r="17" fill="#fff"/><circle cy="-39" r="12" fill="#fff"/><path fill="#d9d2ea" d="M5-29A17 17 0 0 1 6 3 22 22 0 0 0 5-29zM4-50A12 12 0 0 1 4-28 17 17 0 0 0 4-50z"/><path fill="#d9534f" d="M-11-31q11 6 22 0v5q-11 6-22 0zM5-28l9 14-6 2-7-14z"/><path fill="#f08a3c" d="M0-39l-13 3 13 2z"/><circle cx="-5" cy="-43" r="1.700" fill="#2b1a24"/><circle cx="3" cy="-43" r="1.700" fill="#2b1a24"/><path fill="none" stroke="#6b3b3a" stroke-width="2" stroke-linecap="round" d="M-16-18l-15-10M-26-25l-1-6M16-18l14-12"/><path fill="#3b2b52" d="M-12-50h24v3h-24zM-8-64H8v14H-8z"/></g>
+<g class="bun"><g transform="translate(236 664)"><ellipse cx="1" cy="1" rx="13" ry="3" fill="#bdb6da"/><circle cx="12" cy="-7" r="4" fill="#fff"/><ellipse cx="2" cy="-8" rx="11" ry="9" fill="#fdf6ff"/><path fill="#fdf6ff" d="M-9-18q-5-16-1-17 4 0 4 16zM-4-18q0-17 4-16 3 2-1 17z"/><circle cx="-7" cy="-14" r="7" fill="#fdf6ff"/><circle cx="-9" cy="-15" r="1.400" fill="#2b1a24"/><circle cx="-14" cy="-13" r="1.300" fill="#e58a9b"/></g></g>
+<g transform="translate(140 640) scale(0.9)"><path fill="#a77be0" d="M-6 0V-22L0-31 6-22V0z"/><path fill="#e3cdff" d="M-6-22L0-31V0H-6z"/><path fill="#7a4fbd" d="M6 0L8-13 13-18 16-12 13 0z"/><path fill="#e3cdff" d="M-6 0L-9-11-13-14-15-8-12 0z"/><ellipse cy="1" rx="19" ry="4" fill="#fff"/></g><g transform="translate(268 682) scale(0.8)"><path fill="#f08fab" d="M-6 0V-22L0-31 6-22V0z"/><path fill="#ffd9e2" d="M-6-22L0-31V0H-6z"/><path fill="#cf6f8e" d="M6 0L8-13 13-18 16-12 13 0z"/><path fill="#ffd9e2" d="M-6 0L-9-11-13-14-15-8-12 0z"/><ellipse cy="1" rx="19" ry="4" fill="#fff"/></g><g transform="translate(352 662) scale(1.15)"><path fill="#a77be0" d="M-6 0V-22L0-31 6-22V0z"/><path fill="#e3cdff" d="M-6-22L0-31V0H-6z"/><path fill="#7a4fbd" d="M6 0L8-13 13-18 16-12 13 0z"/><path fill="#e3cdff" d="M-6 0L-9-11-13-14-15-8-12 0z"/><ellipse cy="1" rx="19" ry="4" fill="#fff"/></g><g transform="translate(378 628) scale(0.6)"><path fill="#5b9fe0" d="M-6 0V-22L0-31 6-22V0z"/><path fill="#cfe8ff" d="M-6-22L0-31V0H-6z"/><path fill="#3b74b8" d="M6 0L8-13 13-18 16-12 13 0z"/><path fill="#cfe8ff" d="M-6 0L-9-11-13-14-15-8-12 0z"/><ellipse cy="1" rx="19" ry="4" fill="#fff"/></g><g transform="translate(196 690) scale(0.7)"><path fill="#4fb59a" d="M-6 0V-22L0-31 6-22V0z"/><path fill="#b5f0dc" d="M-6-22L0-31V0H-6z"/><path fill="#2f8a74" d="M6 0L8-13 13-18 16-12 13 0z"/><path fill="#b5f0dc" d="M-6 0L-9-11-13-14-15-8-12 0z"/><ellipse cy="1" rx="19" ry="4" fill="#fff"/></g><g transform="translate(-60 650) scale(1.1)"><path fill="#5b9fe0" d="M-6 0V-22L0-31 6-22V0z"/><path fill="#cfe8ff" d="M-6-22L0-31V0H-6z"/><path fill="#3b74b8" d="M6 0L8-13 13-18 16-12 13 0z"/><path fill="#cfe8ff" d="M-6 0L-9-11-13-14-15-8-12 0z"/><ellipse cy="1" rx="19" ry="4" fill="#fff"/></g><g transform="translate(-190 670) scale(1.2)"><path fill="#a77be0" d="M-6 0V-22L0-31 6-22V0z"/><path fill="#e3cdff" d="M-6-22L0-31V0H-6z"/><path fill="#7a4fbd" d="M6 0L8-13 13-18 16-12 13 0z"/><path fill="#e3cdff" d="M-6 0L-9-11-13-14-15-8-12 0z"/><ellipse cy="1" rx="19" ry="4" fill="#fff"/></g><g transform="translate(480 660) scale(1.1)"><path fill="#4fb59a" d="M-6 0V-22L0-31 6-22V0z"/><path fill="#b5f0dc" d="M-6-22L0-31V0H-6z"/><path fill="#2f8a74" d="M6 0L8-13 13-18 16-12 13 0z"/><path fill="#b5f0dc" d="M-6 0L-9-11-13-14-15-8-12 0z"/><ellipse cy="1" rx="19" ry="4" fill="#fff"/></g><g transform="translate(620 650) scale(1.2)"><path fill="#f08fab" d="M-6 0V-22L0-31 6-22V0z"/><path fill="#ffd9e2" d="M-6-22L0-31V0H-6z"/><path fill="#cf6f8e" d="M6 0L8-13 13-18 16-12 13 0z"/><path fill="#ffd9e2" d="M-6 0L-9-11-13-14-15-8-12 0z"/><ellipse cy="1" rx="19" ry="4" fill="#fff"/></g></svg>
+<canvas id="fall" aria-hidden="true"></canvas>
+<svg id="ufo" viewBox="0 0 120 110" aria-hidden="true"><path class="beam" fill="#c9ffe9" opacity=".45" d="M46 42h28l18 66H28z"/><path fill="#bfeaf5" d="M38 28a22 22 0 0 1 44 0z"/><circle cx="60" cy="19" r="8" fill="#7fd08a"/><circle cx="57" cy="18" r="1.800" fill="#1c2348"/><circle cx="63" cy="18" r="1.800" fill="#1c2348"/><path d="M57 22q3 2.500 6 0" fill="none" stroke="#1c2348" stroke-width="1.300" stroke-linecap="round"/><path d="M68 15l9-7" stroke="#7fd08a" stroke-width="3" stroke-linecap="round"/><ellipse cx="60" cy="34" rx="46" ry="13" fill="var(--a,#b9b3d8)"/><path fill="var(--b,#837bb0)" d="M14 34q46 14 92 0-6 13-46 13T14 34z"/><g fill="#ffe08a"><circle cx="32" cy="37" r="3.500"/><circle cx="51" cy="41" r="3.500"/><circle cx="70" cy="41" r="3.500"/><circle cx="88" cy="37" r="3.500"/></g></svg>
+<p id="msg" aria-live="polite"></p>
+<canvas id="snow" aria-hidden="true"></canvas>
+<canvas id="top" aria-hidden="true"></canvas>
+</div>
+<style>
+#sill{position:relative;background:#94603f;border-top:8px solid #b87d54;padding:16px 20px max(18px,env(safe-area-inset-bottom));display:flex;justify-content:flex-end;align-items:center;min-height:96px}
+#teo{position:absolute;left:16px;bottom:22px;width:112px;cursor:pointer}
+#gems{position:absolute;left:127px;bottom:28px;width:clamp(56px,19vw,104px);pointer-events:none}
+#tail{transform-origin:88px 92px;animation:w .5s infinite alternate}@keyframes w{to{transform:rotate(16deg)}}
+.gl path{transform-box:fill-box;transform-origin:center;animation:g 2.4s infinite alternate}.gl path:nth-child(2){animation-delay:-.8s}.gl path:nth-child(3){animation-delay:-1.600s}@keyframes g{from{transform:scale(.2);opacity:.2}}
+button{min-height:48px;padding:10px 22px;border:0;border-radius:24px;background:#fff6e6;color:#4d2436;font:800 17px/1.2 Nunito,system-ui,sans-serif;cursor:pointer}
+#go.alt:not(:focus-visible){position:absolute;opacity:0;pointer-events:none}
+button:focus-visible{outline:3px solid #2b1a24;outline-offset:3px}
+</style>
+<div id="sill">
+<svg id="teo" viewBox="0 0 120 130" aria-hidden="true">
+<path id="tail" d="M86 100q26-2 22-28" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/>
+<path fill="#fff" d="M28 126q-6-52 30-54 38 2 34 54z"/><path fill="#ddd7ea" d="M70 76q26 8 22 50H74q8-26-4-50z"/>
+<path fill="#d9534f" d="M34 72q24 14 48 0l2 10q-26 14-52 0z"/>
+<circle cx="58" cy="45" r="31" fill="#fff" stroke="#b3a9cf" stroke-width="2"/>
+<path fill="#cfc4e0" d="M31 26Q12 28 16 58q12 6 18-10zM85 26q19 2 15 32-12 6-18-10z"/>
+<circle cx="47" cy="43" r="4" fill="#2b1a24"/><circle cx="69" cy="43" r="4" fill="#2b1a24"/>
+<ellipse cx="58" cy="53" rx="5.5" ry="4" fill="#2b1a24"/><path d="M50 60q8 7 16 0" fill="none" stroke="#2b1a24" stroke-width="2.5" stroke-linecap="round"/><path d="M55 63h7v6q-3.500 4-7 0z" fill="#f08a94"/>
+<ellipse cx="42" cy="125" rx="11" ry="5" fill="#fff"/><ellipse cx="72" cy="125" rx="11" ry="5" fill="#fff"/></svg>
+<svg id="gems" viewBox="0 0 108 74" aria-hidden="true">
+<path fill="#5d3f8f" d="M2 70l4-12 46 0 6 12z"/>
+<path fill="#a77be0" d="M8 62l-4-22 7-10 8 9 2 23zM36 62l4-28 8-9 6 11-5 26z"/><path fill="#7a4fbd" d="M11 30l8 9 2 23h-7zM48 25l6 11-5 26h-7z"/>
+<path fill="#c9a4f5" d="M18 62V18L28 4l10 14v44z"/><path fill="#8d5fd0" d="M28 4l10 14v44H29z"/><path fill="#ecdcff" d="M18 18L28 4l1 16-5 42h-6z"/>
+<path fill="#f4a9bd" d="M56 70l-2-14 9-11 13 1 6 12-4 12z"/><path fill="#ffd3dd" d="M54 56l9-11 5 10-6 6z"/><path fill="#d97f9b" d="M76 46l6 12-4 12H66l2-15z"/>
+<path fill="#4fb59a" d="M84 70V46l7-9 8 9v24z"/><path fill="#a5ead2" d="M84 46l7-9v33h-7z"/><path fill="#2f8a74" d="M95 70V41l4 5v24z"/>
+<g class="gl" fill="#fff"><path d="M24 14l1.500 5 5 1.500-5 1.500-1.500 5-1.500-5-5-1.500 5-1.500z"/><path d="M63 46l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/><path d="M91 42l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/></g></svg>
+<button id="go" class="alt">Mutasd kaparás nélkül</button>
+</div></main>
+<script>{
+// Az üzenetek szabadon átírhatók. Idézetnél a második szöveg a szerző.
+const M=[['Jó reggelt, Mini. Ez a hó ma neked esik.'],
+['A felkelés már megvan. A többi ráér.'],
+['Igyál valami meleget, és ne siess vele.'],
+['Teo szerint te vagy a legjobb ember a világon. Egyetértek vele.'],
+['Ha ma le kell hülyézned valakit, itt vagyok. De NEM HÜLYE!'],
+['Mosolyogj rá ma valakire. Neki is jobb napja lesz tőle.'],
+['Egyél ma valami nagyon finomat. A croissant is ér.'],
+['Okosabb vagy, mint amennyire reggel hétkor érzed magad.'],
+['Ha nehéz a napod, írj rám. Ha könnyű, akkor is.'],
+['Jól áll a hajad. Igen, most is, pont így kócosan.'],
+['Nevess ma egyszer akkorát, hogy „Gyaaa” legyen belőle.'],
+['Valaki ma reggel már gondolt rád. Tippelhetsz, ki volt.'],
+['Mára egyetlen elintézett dolog is bőven elég.'],
+['Szép ez a hó, de te szebb vagy.'],
+['Tegyél be egy jó számot, és táncolj rá a konyhában.'],
+['Ha valaki ma megbánt, szólj. Teóval ketten megyünk.'],
+['Amit a fejedbe veszel, abból lesz valami. Hiszek benned.'],
+['Az ufók miattad jöttek. Megértem őket.'],
+['Vegyél fel valami puhát. Ez ma egy pulcsis nap.'],
+['Simogasd meg Teót helyettem is.'],
+['Szeretem, ahogy gondolkodsz. Sosem tudom, mi lesz a következő mondatod.'],
+['A rossz napjaiddal együtt is jó, hogy vagy.'],
+['Bár kicsi, de vad.','William Shakespeare: Szentivánéji álom'],
+['Jól csak a szívével lát az ember.','Antoine de Saint-Exupéry: A kis herceg'],
+['Nem félek a viharoktól, mert most tanulom vezetni a hajómat.','Louisa May Alcott: Kisasszonyok'],
+['Sokszor úgy érzem, az éjszaka színesebb a nappalnál.','Vincent van Gogh, levél a húgának'],
+['Nincs báj, ami felérne a szív gyengédségével.','Jane Austen: Emma'],
+['Nem vagyok madár, és nem ejt foglyul semmilyen háló.','Charlotte Brontë: Jane Eyre'],
+['A lélek a gondolatai színét veszi fel.','Marcus Aurelius: Elmélkedések'],
+['Hát nem jó arra gondolni, hogy a holnap új nap, és még nincs benne egy hiba sem?','L. M. Montgomery: Anne otthonra talál']],
+END=['Elfogytak a cetlik. A többit személyesen mondom el.'];
+const $=i=>document.getElementById(i),P=$('pane'),S=$('snow'),F=$('fall'),T=$('top'),t=T.getContext('2d'),U=$('ufo'),c=S.getContext('2d'),f=F.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,R=Math.random;
+let W,H,cells=[],cur,turn=0,round=0,touched=false,open=false,busy=false,last=null,gems=[],pile=[],hearts=[],trip=null,bits=[],flakes=[...Array(60)].map(()=>[R(),R(),1+R()*2.5,R()*6]);
+// amit már lekapart, azt a böngésző megjegyzi, így másnap sem ismétlődik
+const KEY='havas-latott';let used=[];try{used=JSON.parse(localStorage.getItem(KEY))||[]}catch{}
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(used))}catch{}};
+function next(){const a=M.filter(m=>!used.includes(m[0]));if(!a.length){used=[];keep();return END}
+ if(a[0]===M[0])return M[0];
+ const b=a.filter(m=>!!m[1]===(turn%3===1));turn++;const l=b.length?b:a;return l[R()*l.length|0]}
+const SKY=[['#28345f','#7a4f86','#f2a07f'],['#14253f','#1f5560','#8cc4ae'],['#3d2550','#8f4470','#f7b08c'],['#1b3157','#3a6590','#f3cda6']];
+function show(){cur=next();const m=$('msg');m.textContent='';const b=document.createElement('span');b.textContent=cur[1]?'„'+cur[0]+'”':cur[0];m.append(b);
+ if(cur[1]){const a=document.createElement('small');a.textContent=cur[1];m.append(a)}
+ const k=SKY[round++%SKY.length];document.querySelectorAll('.k').forEach((e,i)=>e.setAttribute('stop-color',k[i]));P.style.background=k[0];$('aur').style.opacity=k===SKY[1]?1:0;grid()}
+// a szöveg alatti terület rácsa: ha ez nagyrészt le van kaparva, kész
+function grid(){const b=P.getBoundingClientRect();cells=[];for(const e of $('msg').children){const q=e.getBoundingClientRect(),x=q.left-b.left-P.clientLeft,y=q.top-b.top-P.clientTop;
+ for(let i=x+4;i<x+q.width;i+=11)for(let j=y+6;j<y+q.height;j+=11)cells.push([i,j,0])}}
+const C=[['#a77be0','#ecdcff','#7a4fbd'],['#f08fab','#ffe0e8','#cf6f8e'],['#4fb59a','#c2f5e4','#2f8a74'],['#5b9fe0','#d6ecff','#3b74b8']];
+// egy kristály: x, y, méret, forgás, szín
+function gem(k,g){k.save();k.translate(g.x,g.y);k.rotate(g.a);const z=g.z;if(g.k){for(const i of[-2,2,-1,1,0]){k.fillStyle=i%2?'#d98a3d':'#efae5c';k.beginPath();k.ellipse(i*z*.42,i*i*z*.13,z*.36,z*(.62-Math.abs(i)*.13),i*.35,0,7);k.fill()}k.restore();return}const p=(col,...v)=>{k.fillStyle=col;k.beginPath();for(let i=0;i<v.length;i+=2)k.lineTo(v[i]*z,v[i+1]*z);k.fill()};
+ p(g.c[0],-.45,.8,-.45,-.5,0,-1,.45,-.5,.45,.8,0,1);p(g.c[1],-.45,.8,-.45,-.5,0,-1,-.1,-.4,-.1,.9);p(g.c[2],.45,-.5,.45,.8,0,1,.18,-.4);k.restore()}
+const mk=(x,y)=>({x,y,z:11+R()*7,a:R()*1.6-.8,c:C[R()*4|0]});
+function drop(g){g.vx=R()*3-1.5;g.vy=-2-R()*2;g.va=R()*.2-.1;g.f=H-5-R()*12;g.on=0;if(still){g.y=g.f;g.on=1}pile.push(g);if(pile.length>36)pile.shift()}
+function flake(x,y,z){c.beginPath();for(let i=0;i<6;i++){const a=i*Math.PI/3,u=Math.cos(a),v=Math.sin(a);c.moveTo(x,y);c.lineTo(x+u*z,y+v*z);
+ for(const d of[.7,-.7]){c.moveTo(x+u*z*.6,y+v*z*.6);c.lineTo(x+u*z*.6+Math.cos(a+d)*z*.35,y+v*z*.6+Math.sin(a+d)*z*.35)}}c.stroke()}
+function paint(){
+ c.globalCompositeOperation='source-over';c.globalAlpha=1;
+ const g=c.createLinearGradient(0,0,W,H);['#aebbdc','#eef2fc','#b9c5e4','#f6f8ff','#a9b7da','#e6ecfa','#b4c1e1'].forEach((k,i)=>g.addColorStop(i/6,k));c.fillStyle=g;c.fillRect(0,0,W,H);
+ c.strokeStyle='#ffffffb0';c.lineWidth=2;c.lineCap='round';for(let y=26,o=0;y<H+30;y+=58,o^=1)for(let x=o?0:33;x<W+30;x+=66)flake(x,y,13);
+ for(let i=0;i<W*H/70;i++){c.fillStyle=i%2?'#ffffff90':'#8294c450';c.fillRect(R()*W,R()*H,1.4,1.4)}
+ touched=false;
+ const z=Math.min(W*.13,H*.1,62),L=round<2?['Jó reggelt!','Kapard le a havat']:['Kapard le'];c.textAlign='center';c.textBaseline='middle';c.fillStyle='#33406e';
+ L.forEach((l,i)=>{c.font=`700 ${i?z*.8:z}px Caveat,cursive`;c.fillText(l,W/2,H*.35+(i-(L.length-1)/2)*z*1.1)});
+ c.globalAlpha=1;
+ gems=[...Array(7)].map((_,i)=>mk((.12+.76*R())*W,(i<4?.08+.13*R():.5+.32*R())*H));
+ for(const g of gems){gem(c,g);const k=c.createRadialGradient(g.x,g.y+g.z*1.1,0,g.x,g.y+g.z*1.1,g.z*1.5);k.addColorStop(0,'#fff');k.addColorStop(.5,'#ffffffe0');k.addColorStop(1,'#ffffff00');c.fillStyle=k;c.fillRect(g.x-2*g.z,g.y-g.z,4*g.z,4*g.z)}
+ last=null}
+function size(){const d=Math.min(devicePixelRatio||1,2);W=P.clientWidth;H=P.clientHeight;for(const e of[S,F,T]){e.width=W*d;e.height=H*d;e.getContext('2d').setTransform(d,0,0,d,0,0)}for(const g of pile){g.x=Math.min(g.x,W-10);g.y=g.f=H-5-R()*12;g.on=1}if(cur)grid();if(!open)paint();if(still)tick()}
+function wipe(x,y){
+ const r=Math.max(15,Math.min(W,H)*.042),a=last||[x,y],n=Math.max(1,Math.ceil(Math.hypot(x-a[0],y-a[1])/(r*.4)));
+ touched=true;c.globalCompositeOperation='destination-out';c.fillStyle='#000';
+ for(let i=1;i<=n;i++){const u=a[0]+(x-a[0])*i/n,v=a[1]+(y-a[1])*i/n;
+  // szögletes, rojtos szél, mint egy pénzérmével kapart sorsjegyen
+  c.beginPath();for(let j=0;j<11;j++){const t=j/11*6.283,d=r*(.78+R()*.42);c.lineTo(u+Math.cos(t)*d,v+Math.sin(t)*d)}c.fill();
+  for(const k of cells)if(!k[2]&&Math.hypot(k[0]-u,k[1]-v)<r)k[2]=1;
+  gems=gems.filter(g=>Math.hypot(g.x-u,g.y-v)>r+g.z*.5||drop(g));
+  if(!still&&bits.length<130&&R()<.7)bits.push([u+R()*r-r/2,v+r*.5,R()*3-1.5,R()*2-1,3+R()*6,R()*6])}
+ last=[x,y];if(cells.filter(k=>k[2]).length>cells.length*.86)reveal();else if(still)tick()}
+function reveal(){if(open)return;open=true;last=null;gems.forEach(drop);gems=[];if(still)tick();setTimeout(fly,seen?2500+R()*9000:1800);S.classList.add('melt');$('msg').removeAttribute('aria-hidden');$('go').className='';$('go').textContent='Essen még hó';if(cur!==END){used.push(cur[0]);keep()}}
+let seen=false,trips=0;
+// az ufó csak akkor jön, ha már látszik a táj
+function fly(){if(!open||trip||still)return;seen=true;const v=trips++%3,l=trips%2>0,w=U.clientWidth;U.style.setProperty('--a',['#b9b3d8','#f5a9c0','#9fd8b4'][v]);U.style.setProperty('--b',['#837bb0','#c96f90','#5aa57c'][v]);trip={l,w,p:0,y:v===1?H*.6:H*.02,g:0,v};U.style.visibility='visible'}
+function ufo(){if(!trip)return;const o=trip;o.p+=o.p>.42&&o.p<.58?.0012:.0045;const x=-o.w+(W+2*o.w)*(o.l?o.p:1-o.p);
+ U.style.transform=`translate(${x}px,${o.y+Math.sin(o.p*30)*7}px) rotate(${Math.sin(o.p*22)*5}deg)`;U.classList.toggle('on',o.p>.42&&o.p<.58);
+ if(o.p>.5&&!o.g){o.g=1;gift(x+o.w/2,o.y+o.w*.5)}
+ if(o.p>=1){trip=null;U.style.visibility='hidden';setTimeout(fly,14000+R()*14000)}}
+// lila ufó: kristály, rózsaszín: szívek, zöld: croissant
+function gift(x,y){if(trip.v===1){for(let i=0;i<6;i++)hearts.push([x+R()*50-25,y+R()*30,R()*6,1,7+R()*6]);return}const g=mk(x,y);if(trip.v===2){g.k=1;g.z=17}drop(g)}
+U.addEventListener('pointerdown',()=>{if(trip&&pile.length<60)gift(trip.w/2+U.getBoundingClientRect().left-P.getBoundingClientRect().left-12,trip.y+trip.w*.5)});
+$('teo').addEventListener('click',()=>{for(let i=0;i<5;i++)hearts.push([45+R()*30,H-70-R()*20,R()*6,1,7+R()*6]);if(still)hearts=[]});
+function again(){busy=true;S.className='off';round++;paint();round--;S.offsetWidth;S.className='';
+ setTimeout(()=>{$('msg').setAttribute('aria-hidden','true');show();open=false;busy=false;$('go').className='alt';$('go').textContent='Mutasd kaparás nélkül'},still?0:950)}
+function tick(){f.clearRect(0,0,W,H);f.fillStyle='#fff';
+ for(const k of flakes){if(!still){k[1]+=k[2]*.0007;k[0]+=Math.sin(k[3]+=.012)*.0005;if(k[1]>1.02){k[1]=-.02;k[0]=R()}}f.globalAlpha=.75;f.beginPath();f.arc(k[0]*W,k[1]*H,k[2],0,7);f.fill()}
+ f.globalAlpha=1;ufo();t.clearRect(0,0,W,H);
+ for(const g of pile){if(!g.on){g.vy+=.35;g.x=Math.max(10,Math.min(W-10,g.x+g.vx));g.y+=g.vy;g.a+=g.va;if(g.y>=g.f){g.y=g.f;if(g.vy>3){g.vy*=-.35;g.vx*=.6}else g.on=1}}gem(t,g)}
+ t.fillStyle='#ff7f98';hearts=hearts.filter(h=>{h[1]-=1.2;h[0]+=Math.sin(h[2]+=.06)*.6;h[3]-=.009;if(h[3]<=0)return false;const[x,y,,o,z]=h;t.globalAlpha=o;t.beginPath();t.moveTo(x,y+z);t.bezierCurveTo(x-2*z,y-z*.3,x-z*.8,y-z*1.4,x,y-z*.4);t.bezierCurveTo(x+z*.8,y-z*1.4,x+2*z,y-z*.3,x,y+z);t.fill();return true});t.globalAlpha=1;t.fillStyle='#fff';
+ bits=bits.filter(b=>{b[0]+=b[2];b[1]+=b[3]+=.35;b[5]+=.2;t.save();t.translate(b[0],b[1]);t.rotate(b[5]);t.fillStyle=b[4]>6?'#dfe6f8':'#9fafd6';t.fillRect(-b[4]/2,-1.5,b[4],3);t.restore();return b[1]<H});
+ if(!still)requestAnimationFrame(tick)}
+const at=e=>{const b=S.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]};
+P.addEventListener('pointerdown',e=>{if(open||busy)return;try{P.setPointerCapture(e.pointerId)}catch{}last=null;wipe(...at(e))});
+P.addEventListener('pointermove',e=>{if(open||busy||!last)return;wipe(...at(e))});
+for(const t of['pointerup','pointercancel'])P.addEventListener(t,()=>last=null);
+$('go').addEventListener('click',()=>{if(!busy)open?again():reveal()});
+size();show();paint();document.fonts?.load('700 40px Caveat').then(()=>{grid();if(!touched&&!open)paint()}).catch(()=>{});$('msg').setAttribute('aria-hidden','true');
+const ro=new ResizeObserver(size);ro.observe(P);if(!still)tick();
+}</script></body></html>
