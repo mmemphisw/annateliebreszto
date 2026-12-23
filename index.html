@@ -2,7 +2,7 @@
 <html lang="hu"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Havas jó reggelt</title>
-<meta name="claude:search" content="Havas ablak reggeli üzenetekkel: a látogató sorsjegyszerűen lekaparja a havas bevonatot, és alatta egy rövid, kedves üzenetet talál. Új hó hullik, és jön a következő. A legvégén sötét lesz, és az ujjával zseblámpázva találja meg az ufót, ami egy vicces űrlényes fotót hoz. A hóból kristályok potyognak, néha átrepül egy ufó. Hajnali téli táj faházzal és hóemberrel, ásványok és egy fehér kiskutya a párkányon. Játékos kaparós üdvözlőlap.">
+<meta name="claude:search" content="Havas ablak reggeli üzenetekkel: a látogató sorsjegyszerűen lekaparja a havas bevonatot, és alatta egy rövid, kedves üzenetet vagy idézetet talál. Új hó hullik, és jön a következő. A legvégén sötét lesz, és az ujjával zseblámpázva találja meg az ufót, ami egy vicces űrlényes fotót hoz. A hóból kristályok potyognak, néha átrepül egy ufó. Hajnali téli táj faházzal és hóemberrel, ásványok és egy fehér kiskutya a párkányon. Játékos kaparós üdvözlőlap.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@600;800&display=swap">
 <style>
 :root{color-scheme:dark}
@@ -101,7 +101,10 @@ const M=[['Jó reggelt, Mini. Ez a hó ma neked esik.'],
 ['Ha nehéz a napod, írj rám. Ha könnyű, akkor is.'],
 ['Jól áll a hajad. Igen, most is, pont így kócosan.'],
 ['Nevess ma egyszer akkorát, hogy „Gyaaa” legyen belőle.'],
-['Valaki ma reggel már gondolt rád. Tippelhetsz, ki volt.']],
+['Valaki ma reggel már gondolt rád. Tippelhetsz, ki volt.'],
+['Bár kicsi, de vad.','William Shakespeare: Szentivánéji álom'],
+['Jól csak a szívével lát az ember.','Antoine de Saint-Exupéry: A kis herceg'],
+['Sokszor úgy érzem, az éjszaka színesebb a nappalnál.','Vincent van Gogh, levél a húgának']],
 END=['Elfogytak a cetlik. A többit személyesen mondom el.'];
 const $=i=>document.getElementById(i),P=$('pane'),S=$('snow'),F=$('fall'),T=$('top'),t=T.getContext('2d'),U=$('ufo'),c=S.getContext('2d'),f=F.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,R=Math.random;
 let W,H,cells=[],cur,turn=0,round=0,touched=false,open=false,busy=false,last=null,gems=[],pile=[],hearts=[],trip=null,bits=[],flakes=[...Array(60)].map(()=>[R(),R(),1+R()*2.5,R()*6]);
